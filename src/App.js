@@ -1,4 +1,6 @@
+
 import React, { useState, useEffect } from "react";
+
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Marquee from "./components/Marquee";
@@ -11,21 +13,24 @@ import Experience from "./components/Experience";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import ScrollUp from "./components/ScrollUp";
+
 import "./assets/css/style.css";
-import "./assets/css/footer.css";
 
 function App() {
   const [theme, setTheme] = useState("light");
+
   const toggleTheme = () => {
     setTheme((prev) => (prev === "light" ? "dark" : "light"));
   };
+
   useEffect(() => {
     document.body.className = theme + "-theme";
   }, [theme]);
+
   return (
     <>
-      <ScrollUp />
       <Header theme={theme} toggleTheme={toggleTheme} />
+
       <main>
         <Hero />
         <Marquee />
@@ -36,7 +41,6 @@ function App() {
               <Projects />
               <Education />
               <Experience />
-
               <Certificates />
             </div>
 

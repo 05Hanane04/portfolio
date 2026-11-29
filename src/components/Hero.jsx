@@ -10,12 +10,13 @@ function Hero() {
 
             <h1 className="h1">
               Hello , I am <br></br>
-              <b>Challal Hanane</b> , <br></br>Computer Science Student.
+              <b>CHALLAL Hanane</b> , <br></br>Computer Science Student.
             </h1>
 
             <p className="h3">
-              Passionate about Web Development & Data Science.
+              Passionate about Web Development & Data Engineering . Currently pursuing my studies at EMSI.
             </p>
+            
 
             <div className="btn-group">
               <a href="#contact" className="btn btn-primary">
@@ -51,8 +52,8 @@ function Hero() {
                     dominantBaseline="middle"
                   >
                     <textPath href="#circlePath">
-                      WEB • DEVELOPMENT • CREATIVE • DESIGN • WEB • FULL STACK •
-                      CREATIVE • DESIGN • FULL STACK •
+                  • ELEGANT • CREATIVE • RESPONSIVE • DESIGN • WEB • FULL STACK •
+                      BUILD • CODE • INSPIRE • INNOVATIVE
                     </textPath>
                   </text>
                 </svg>

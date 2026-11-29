@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+
 body {
   transition:
     background-color 0.4s ease,
@@ -13,31 +15,31 @@ body {
 }
 
 .light-theme {
-  --background-primary: #f4efe6; /* beige très clair */
-  --background-secondary: #e8dccb; /* beige sable */
+  --background-primary: #F4F9FE; /* beige très clair */
+  --background-secondary: #E7F2FB; /* beige sable */
 
-  --action-primary: #c6a27e; /* beige foncé */
-  --action-secondary: #d8c3a5;
+  --action-primary: #A9D6F5; /* beige foncé */
+  --action-secondary: #D6EAF8;
 
-  --foreground-primary: #3e2f25; /* marron foncé */
-  --foreground-secondary: #6b5b4d; /* marron moyen */
-  --foreground-tertiary: #a08d7c; /* beige grisé */
+  --foreground-primary: #17324D; /* marron foncé */
+  --foreground-secondary: #42627F; /* marron moyen */
+  --foreground-tertiary: #7893AD; /* beige grisé */
 
-  --accent: #b8894f; /* doré chaud */
+  --accent: #4A9BD6; /* doré chaud */
 }
 
 .dark-theme {
-  --background-primary: #2b1e17; /* marron très foncé */
-  --background-secondary: #3a2a21; /* chocolat */
+  --background-primary: #07182B; /* marron très foncé */
+  --background-secondary: #0B2540; /* chocolat */
 
-  --action-primary: #5c4435; /* marron moyen */
-  --action-secondary: #2b1e17;
+  --action-primary: #173B5E; /* marron moyen */
+  --action-secondary: #07182B;
 
-  --foreground-primary: #f5ede3; /* beige clair */
-  --foreground-secondary: #e2d5c3;
-  --foreground-tertiary: #bcae9c;
+  --foreground-primary: #EAF4FC; /* beige clair */
+  --foreground-secondary: #C5D9ED;
+  --foreground-tertiary: #8FB6D3;
 
-  --accent: #c89b5a; /* doré lumineux */
+  --accent: #4A9BD6; /* doré lumineux */
 }
 
 :root {
@@ -106,19 +108,19 @@ html {
 }
 
 .light-theme::-webkit-scrollbar-thumb {
-  border-color: hsl(0, 0%, 90%);
+  border-color: #E7F2FB;
 }
 
 .dark-theme::-webkit-scrollbar-thumb {
-  border-color: hsl(219, 27%, 20%);
+  border-color: #0B2540;
 }
 
 .light-theme::-webkit-scrollbar-track {
-  background: hsl(0, 0%, 90%);
+  background: #E7F2FB;
 }
 
 .dark-theme::-webkit-scrollbar-track {
-  background: hsl(219, 27%, 20%);
+  background: #0B2540;
 }
 
 .h1,
@@ -213,14 +215,14 @@ header.scrolled .nav-link {
   padding-left: 15px;
 }
 .btn-primary:hover {
-  background: #2b1e17;
+  background: #07182B;
   color: var(--action-primary);
   transition: ease-in-out 0.3s;
 }
 
 .btn-secondary {
-  background-color: #d8c3a5;
-  color: #2b1e17;
+  background-color: #D6EAF8;
+  color: #07182B;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   padding: 10px;
   border: 3px solid var(--foreground-tertiary);
@@ -231,25 +233,25 @@ header.scrolled .nav-link {
   font-size: 22px;
 }
 .btn-secondary:hover {
-  border-color: #2b1e17;
+  border-color: #07182B;
   transition: ease-in-out 0.3s;
 }
 
 .dark-theme .btn-primary {
-  color: #2b1e17;
+  color: #07182B;
 }
 .dark-theme .btn-primary:hover {
-  background-color: #b8894f;
+  background-color: #4A9BD6;
 }
 .dark-theme .btn-secondary {
-  color: #b8894f;
-  border-color: #b8894f;
+  color: #4A9BD6;
+  border-color: #4A9BD6;
 }
 .dark-theme .btn-secondary:hover {
-  background-color: #b8894f;
-  color: #2b1e17;
+  background-color: #4A9BD6;
+  color: #07182B;
 
-  border-color: #b8894f;
+  border-color: #4A9BD6;
 }
 .dark-theme .blog-topic {
   background: var(--action-primary);
@@ -315,7 +317,7 @@ header .btn-group {
 }
 
 :is(.theme-btn-mobile, .nav-menu-btn, .nav-close-btn):hover {
-  background: #d8c3a5;
+  background: #D6EAF8;
   color: var(--white);
 }
 .theme-btn-mobile ion-icon {
@@ -412,10 +414,10 @@ body.dark-theme .theme-btn-mobile .sun {
 
 .logo {
   text-decoration: none;
-  color: #2b1e17;
+  color: #07182B;
   text-shadow:
-    0 0 5px #c6a27e,
-    0 0 10px #c6a27e;
+    0 0 5px #A9D6F5,
+    0 0 10px #A9D6F5;
   transition: 0.3s ease;
   font-size: 22px;
   font-weight: 800;
@@ -426,8 +428,8 @@ body.dark-theme .theme-btn-mobile .sun {
 
 .logo:hover {
   text-shadow:
-    0 0 8px #c6a27e,
-    0 0 15px #c6a27e;
+    0 0 8px #A9D6F5,
+    0 0 15px #A9D6F5;
 }
 .hero {
   background: var(--background-primary);
@@ -439,6 +441,7 @@ body.dark-theme .theme-btn-mobile .sun {
 .hero .h1 {
   margin-bottom: 1rem;
   line-height: 1.6;
+  font-size: 38.5px;
 }
 
 .hero b {
@@ -446,6 +449,8 @@ body.dark-theme .theme-btn-mobile .sun {
   font-weight: inherit;
     font-family: "Playfair Display", serif;
       font-style: italic;
+      font-size: 55px;
+
 
 
 }
@@ -455,6 +460,7 @@ body.dark-theme .theme-btn-mobile .sun {
   margin-bottom: 2rem;
   font-family: "Playfair Display", serif;
   font-style: italic;
+  font-size: 17px;
 }
 .blog-content-wrapper #title-project {
   text-decoration: none;
@@ -683,7 +689,7 @@ body.dark-theme .theme-btn-mobile .sun {
   position: relative;
   padding: 15px;
   border: 1px solid var(--accent);
-  background-color: #d8c3a5;
+  background-color: #D6EAF8;
   backdrop-filter: blur(6px);
 }
 .marquee {
@@ -720,7 +726,7 @@ body.dark-theme .theme-btn-mobile .sun {
 .marquee-track span i {
   font-size: 45px;
   white-space: nowrap;
-  color: #2b1e17;
+  color: #07182B;
   padding: 5px;
 }
 @keyframes scroll-horizontal {
@@ -1513,7 +1519,7 @@ body.dark-theme .theme-btn-mobile .sun {
   padding: 1.25rem 1.5rem;
   border-radius: 14px;
   background: var(--background-secondary);
-  border: 1px solid color-mix(in srgb, rgb(69, 30, 3) 35%, transparent);
+  border: 1px solid color-mix(in srgb, rgb(74, 155, 214) 35%, transparent);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
   transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
@@ -1567,3 +1573,269 @@ body.dark-theme .theme-btn-mobile .sun {
   margin-top: 1rem;
   display: inline-flex;
 }
+
+
+
+/* =========================================
+   TYPOGRAPHY - MOVIERECOM STYLE
+   SPACE GROTESK + DM SANS
+========================================= */
+
+/* Police générale */
+html,
+body {
+  font-family: "DM Sans", sans-serif;
+}
+
+/* Grands titres et titres des sections */
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4 {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+}
+
+/* Hero : grand titre principal */
+.hero .h1 {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+}
+
+/* Nom dans le Hero */
+.hero b {
+  font-family: "Space Grotesk", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+}
+
+/* Sous-titre du Hero */
+.hero .h3 {
+  font-family: "DM Sans", sans-serif;
+  font-style: normal;
+  font-weight: 500;
+}
+
+/* Logo */
+.logo,
+.footer-logo {
+  font-family: "Space Grotesk", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+}
+
+/* Navigation */
+.nav-link {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+}
+
+/* Paragraphes et descriptions */
+p,
+.blog-text,
+.exp-desc,
+.exp-company,
+.edu-item p,
+.contact p,
+.footer-description {
+  font-family: "DM Sans", sans-serif;
+}
+
+/* Projets */
+.blog-card .h3,
+.blog .h2,
+.blog .h4,
+.aside .h2 {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+/* Boutons */
+button,
+.btn,
+input,
+textarea,
+select {
+  font-family: "DM Sans", sans-serif;
+}
+
+/* Texte circulaire autour de la photo */
+.circle-text,
+.circle-text span,
+.circle-text text {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+}
+
+/* Titres de formation et expérience */
+.edu-item h3,
+.exp-header h3,
+#contact .info h3,
+.certificate-content h3 {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+/* Footer */
+.footer-title,
+.footer-logo {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.footer-list,
+.footer-bottom {
+  font-family: "DM Sans", sans-serif;
+}
+
+
+
+
+
+/* =========================================
+   FOOTER - NAVY BLUE + BABY BLUE
+========================================= */
+
+.footer {
+  background: #07182B;
+  color: #C5D9ED;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 4rem 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 3rem;
+}
+
+.footer-logo {
+  font-size: 1.6rem;
+  color: #EAF4FC;
+  margin-bottom: 1rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.footer-description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  opacity: 0.85;
+  color: #C5D9ED;
+  font-family: "DM Sans", sans-serif;
+}
+
+.footer-title {
+  font-size: 1.1rem;
+  color: #A9D6F5;
+  margin-bottom: 3rem;
+  position: relative;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.footer-title::after {
+  content: "";
+  width: 35px;
+  height: 2px;
+  background: #A9D6F5;
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+  font-family: "DM Sans", sans-serif;
+}
+
+.footer-list li {
+  margin-bottom: 0.6rem;
+}
+
+.footer-list a {
+  color: #C5D9ED;
+  transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.footer-list a:hover {
+  color: #4A9BD6;
+  padding-left: 6px;
+}
+
+/* Social icons */
+.footer-socials {
+  display: flex;
+  gap: 15px;
+  margin-top: 0.5rem;
+}
+
+.footer-socials a {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #C5D9ED;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  transition: all 0.3s ease;
+  color: #07182B;
+  border: 1px solid #4A9BD6;
+}
+
+.footer-socials a:hover {
+  transform: translateY(-4px);
+  background: #4A9BD6;
+  color: #FFFFFF;
+}
+
+/* Bottom */
+.footer-bottom {
+  text-align: center;
+  padding: 1.2rem;
+  border-top: 1px solid rgba(197, 217, 237, 0.25);
+  font-size: 1rem;
+  opacity: 0.8;
+  color: #C5D9ED;
+  font-family: "DM Sans", sans-serif;
+}
+
+/* Dark theme */
+.dark-theme .footer-title {
+  color: #A9D6F5;
+}
+
+.dark-theme .footer-list a {
+  color: #EAF4FC;
+}
+
+.dark-theme .footer-list a:hover {
+  color: #4A9BD6;
+}
+
+.dark-theme .footer-logo,
+.dark-theme .footer-description,
+.dark-theme .footer-bottom {
+  color: #EAF4FC;
+}
+
+.dark-theme .footer-socials a {
+  color: #07182B;
+  border: 1px solid #4A9BD6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer {
+    text-align: center;
+  }
+
+  .footer-title::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .footer-socials {
+    justify-content: center;
+  }
+}
+
+
